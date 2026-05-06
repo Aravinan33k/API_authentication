@@ -26,7 +26,7 @@ const users = [
     role : "admin"
   },
   {
-    id: 3,
+    id: 4,
     email: "admin@example.com",
     password: bcrypt.hashSync("admin123", 10),
     role : "manager"
